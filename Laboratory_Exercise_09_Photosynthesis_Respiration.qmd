@@ -475,13 +475,13 @@ c.  Place the tip of a stylus into the CAL slot of the O2 Sensor (between the gr
 
 All questions must be completed prior to leaving the laboratory. Upon completion, you must present your responses to the instructor for review and verification.
 
-1.  What happened to CO₂ in dark vs light?
+1.  ftgrewWhat happened to CO₂ in dark vs light? **CO₂ increased in the light and in the dark. It increased faster in the light.**
 
-2.  What happened to O₂ in dark vs light?
+2.  What happened to O₂ in dark vs light? **O₂ decreased in the light, while in the dark, there were almost no change.**
 
-3.  How do your graphs support respiration?
+3.  How do your graphs support respiration? **CO₂ increases during the light and dark which shows there is a respiration occurring.**
 
-4.  How do your graphs support photosynthesis?
+4.  How do your graphs support photosynthesis? **It does not due to the** **O₂ decreases during the light.**
 
 5.  Explain positive vs negative slopes.
 
