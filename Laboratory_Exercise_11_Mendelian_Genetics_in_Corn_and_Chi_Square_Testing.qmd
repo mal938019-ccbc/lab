@@ -307,17 +307,17 @@ Observed Data**
   ---------------- --------- ------- ------- ------- ------- ----------------- ------- ----- ------------
    **Phenotypes**    **1**    **2**   **3**   **4**   **5**        **6**        **7**         **Total**
 
-         P            19       21       24      24      26          27           23               164                                               
+         P            35       28       29      33      31          36           35               227                                               
 
-        p\*           6        13        10     6       7           6            9                57                                                        
+        p\*           11       17       19      11      15          12           11                96                                                        
 
                                                               **Grand Total**                
   -------------------------------------------------------------------------------------------------------
 
-Dominant Trait:  164
-Recessive Trait:  57
+Dominant Trait:  227
+Recessive Trait:  96
 
-Total Offspring: 221
+Total Offspring: 323
 
 **Step 1: State the Hypothesis in a full sentence**
 
